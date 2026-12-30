@@ -36,13 +36,13 @@
 
 | 주제 | 내용 | 실습 |
 | --- | --- | --- |
-| 01. **텍스트 전처리** | Tokenization, Stopword Removal, Normalization, POS Tagging | [`01_nlp.ipynb`](text_analysis/codes/NLP/01_nlp.ipynb) |
-| 02. **텍스트 시각화** | Word Frequency, Bar Chart, Word Cloud | [`02_graph_wordcloud.ipynb`](text_analysis/codes/NLP/02_graph_wordcloud.ipynb) |
-| 03. **문서 벡터화** | BoW, TF-IDF, Cosine Similarity | [`03_bow_tfidf.ipynb`](text_analysis/codes/CountVector/03_bow_tfidf.ipynb) |
-| 04. **문서 분류** | Multinomial Naive Bayes, Top Words per Class | [`04_docs_classification.ipynb`](text_analysis/codes/CountVector/04_docs_classification.ipynb) |
-| 05. **Ngram** | Unigram, Bigram | [`05_ngram.ipynb`](text_analysis/codes/CountVector/05_ngram.ipynb) |
+| 01. **텍스트 전처리** | Tokenization, Stopword Removal, Normalization, POS Tagging | `01_nlp.ipynb` |
+| 02. **텍스트 시각화** | Word Frequency, Bar Chart, Word Cloud | `02_graph_wordcloud.ipynb` |
+| 03. **문서 벡터화** | BoW, TF-IDF, Cosine Similarity | `03_bow_tfidf.ipynb` |
+| 04. **문서 분류** | Multinomial Naive Bayes, Top Words per Class | `04_docs_classification.ipynb` |
+| 05. **Ngram** | Unigram, Bigram | `05_ngram.ipynb` |
 
-[텍스트 분석 정리](text_analysis/text_analysis.md) · [한국어 텍스트 분석 정리](text_analysis/korean_text_analysis.md)
+[실습 노트북 모음](text_analysis/codes/) · [텍스트 분석 정리](text_analysis/text_analysis.md) · [한국어 텍스트 분석 정리](text_analysis/korean_text_analysis.md)
 
 
 한국어 영화 리뷰 실습용 원자료는 포함하지 않습니다.
